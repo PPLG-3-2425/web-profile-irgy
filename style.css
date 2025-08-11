@@ -1,0 +1,158 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('https://wallpapercave.com/wp/wp7160100.png') no-repeat center center/cover;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: linear-gradient(to right, #7b2ff7, #00c6ff);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+}
+nav h1 {
+    margin: 0;
+    font-size: 20px;
+    text-shadow: 0 0 8px #00f2ff, 0 0 12px #00f2ff;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    padding: 8px 12px; 
+    border-radius: 5px; 
+    display: inline-block;
+}
+nav ul li a:hover {
+    background-color: lightgray;
+    transform: scale(1.1);
+    font-weight: bold;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Profile */
+.profile {
+    text-align: center;
+    margin-top: 50px;
+}
+.profile img {
+    width: 200px;
+    border-radius: 100%;
+    background: white;
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+.profile h3 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+.profile p {
+    font-size: 18px;
+    margin: 0;
+}
+
+.profile img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4);
+}
+
+#about {
+    scroll-margin-top: 150px; 
+    padding: 30px 20px;
+     background: rgba(255, 255, 255, 0.85);
+    color: black;
+    margin: 20px auto;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    max-width: 600px;
+}
+
+#about:hover {
+    transform: scale(1.02);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+}
+
+.prestasi {
+     background: rgba(255, 255, 255, 0.85);
+    margin: 40px;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px 40px;
+    margin: 20px auto;
+    max-width: 600px;
+    transition: transform 0.3s ease;
+    color: black;
+}
+
+.prestasi:hover {
+    transform: scale(1.02);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4);
+}
+
+.prestasi-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.prestasi-container img {
+    width: 200px;
+    border-radius: 10px;
+    border: 3px solid white;
+}
+
+.contact {
+    background: rgba(255, 255, 255, 0.85);
+    margin: 40px;
+    border-radius: 15px;
+    color: black;
+    transition: transform 0.3s ease;
+}
+
+.contact:hover {
+   transform: scale(1.02);
+   transition: transform 0.3s ease;
+   box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+} 
+
+.contact a {
+    color: black;
+    text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.contact a:hover {
+    background-color: gray;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    color: blue;
+    font-weight: bold;
+}
+
+
+ 
